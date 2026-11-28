@@ -1,0 +1,1 @@
+# reset-trial-intellij
